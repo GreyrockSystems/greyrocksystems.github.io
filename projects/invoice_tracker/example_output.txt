@@ -1,0 +1,12 @@
+INVOICE STATUS REPORT
+================================================
+Total invoices: 4
+Paid invoices: 1
+Unpaid invoices: 3
+Overdue invoices: 2
+Paid amount: $2,400.00
+
+OVERDUE FOLLOW-UP
+------------------------------------------------
+INV-1001 | Northstar Studio | $1,250.00 | 25 days overdue
+INV-1004 | Westline Repair | $430.00 | 10 days overdue

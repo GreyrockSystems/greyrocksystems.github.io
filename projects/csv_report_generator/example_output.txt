@@ -1,0 +1,12 @@
+SALES SUMMARY
+========================================
+Rows analyzed: 5
+Units sold: 37
+Total revenue: $1,069.88
+Average transaction revenue: $213.98
+
+TOP PRODUCTS BY REVENUE
+----------------------------------------
+Widget B: $586.50
+Widget C: $267.00
+Widget A: $299.85

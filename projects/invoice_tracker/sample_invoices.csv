@@ -1,0 +1,8 @@
+
+invoice_id,client,invoice_date,due_date,amount,status
+INV-001,Acme Solutions,2026-11-01,2026-11-15,1250.00,paid
+INV-002,Northstar LLC,2026-11-10,2026-12-01,850.00,unpaid
+INV-003,Westfield Services,2026-11-20,2026-12-05,2100.00,unpaid
+INV-004,Blue Ridge Consulting,2026-12-01,2026-12-20,675.00,unpaid
+INV-005,Summit Technologies,2026-11-15,2026-11-30,1500.00,paid
+INV-006,Oakwood Industries,2026-11-25,2026-12-08,950.00,unpaid
