@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Greyrock Systems builds custom Python automation, business workflows, and data processing solutions that eliminate repetitive work.">
+<title>Greyrock Systems | Automation & Technology</title>
+
+<link rel="icon" href="assets/dark.webp"><style>
+@font-face{font-family:Inter;src:url(assets/400.woff);font-display:swap}
+@font-face{font-family:Inter;src:url(assets/700.woff);font-weight:bold;font-display:swap}
+:root{--ink:#071222;--lime:#bbff39;--muted:#506174;--line:#d9e0e6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.6 Inter,Arial,sans-serif;color:var(--ink);background:#f5f7f9}button,a{font:inherit;color:inherit;cursor:pointer;text-decoration:none}button{border:none;background:none;padding:0}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #4496ff;outline-offset:5px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.07;letter-spacing:-.055em}h2{font-size:clamp(36px,4vw,59px)}.wrap{width:min(86%,1230px);margin:auto}section{padding:88px 0}p,li{color:var(--muted)}.top{position:relative;isolation:isolate;background:#030b16;color:white;overflow:hidden}
+.terrain{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.top:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#020916c7,transparent 68%),linear-gradient(#030b1899,transparent 30%,transparent 67%,#020a17a8)}
+nav,footer,.row,.actions,.brand,.btn,.links,.watch,.eyebrow,.menuBtn{display:flex;align-items:center}
+nav,footer,.row{justify-content:space-between}nav{height:94px;border-bottom:1px solid #ffffff29;gap:20px}
+.brand{gap:11px;font-size:20px;line-height:1;font-weight:700;letter-spacing:-.05em}.brand small{font-size:10px;letter-spacing:.58em;display:block;margin-top:6px;padding-left:1px}.brand img{width:43px;mix-blend-mode:screen;filter:contrast(1.32)}.links{gap:36px;font-size:14px;color:#e6ebf4}.links a:hover,.watch:hover{color:var(--lime)}
+.btn{background:var(--lime);color:var(--ink);border-radius:8px;font-weight:bold;width:fit-content;padding:15px 23px;gap:20px;line-height:1.4;transition:.18s}.btn:hover{background:#d2ff85;transform:translateY(-2px)}.btn svg{width:19px;height:19px}nav .btn{background:#ffffff06;color:white;box-shadow:0 0 0 1px #ffffff69;padding:12px 19px;font-size:14px;gap:14px}nav .btn:hover{background:white;color:var(--ink)}
+.hero{padding:clamp(85px,8.3vw,135px) 0 clamp(108px,10vw,166px)}
+.eyebrow{font:600 12px/1.4 monospace;letter-spacing:.13em;text-transform:uppercase;gap:12px;margin-bottom:22px}
+.eyebrow:before{content:"";width:30px;height:3px;background:#82bf0b}.top .eyebrow,.dark .eyebrow{color:var(--lime)}.top .eyebrow:before,.dark .eyebrow:before{background:var(--lime)}
+h1{font-size:clamp(70px,7.1vw,108px);line-height:1.01;letter-spacing:-.073em}em{font-style:normal;color:var(--lime)}
+.hero p{color:#d4ddea;font-size:clamp(17px,1.35vw,21px);max-width:29em;margin:28px 0 34px;line-height:1.55}
+.actions{gap:30px}.watch{gap:12px;font-size:15px;font-weight:700}.watch i{border:1px solid #ffffff94;border-radius:100%;width:41px;height:41px;display:grid;place-items:center}.watch i:before{content:"";margin-left:3px;border:6px solid transparent;border-left:10px solid currentColor;border-right:none}.watch small{font-size:12px;color:#b3c1d4;font-weight:400}.menuBtn{display:none}
+.row{margin-bottom:38px;align-items:end}.row .eyebrow{margin-bottom:14px}.row>a{font-weight:700;font-size:14px;display:flex;gap:10px;align-items:center}.row a:hover,footer a:hover{text-decoration:underline}.grid,.services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}.copy{padding:28px;display:flex;flex-direction:column;flex:1}.card h3{font-size:clamp(21px,1.8vw,28px);letter-spacing:-.04em;margin:13px 0}.tag{font:600 11px monospace;letter-spacing:.09em;color:#526379}.card p,.service p,.step{font-size:15px}.card p{margin-bottom:24px}.card details{margin-top:auto;border-top:1px solid var(--line);padding-top:17px}.card summary{cursor:pointer;font-size:14px;font-weight:bold;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:'+';float:right;font-size:22px;line-height:1}details[open] summary:after{content:'−'}ul{font-size:14px;padding-left:18px}.stack{display:flex;gap:6px;flex-wrap:wrap}.stack span{font:12px monospace;background:#eff3f7;padding:5px 8px;border-radius:4px}
+.art{width:100%;display:block;background:radial-gradient(at 100% 0,#1c3b55,#091729 75%)}.art text{font-family:Inter,sans-serif}
+.dark{background:var(--ink);color:white}.reels{display:grid;grid-template-columns:1.35fr 1fr;gap:6%;align-items:center}.reels h2{font-size:clamp(35px,3.4vw,51px);margin-bottom:28px}video{display:block;width:100%;aspect-ratio:16/9;background:#010812;border-radius:14px;border:1px solid #ffffff32}.pick{border-top:1px solid #ffffff30;padding:17px 0;width:100%;display:flex;align-items:center;gap:16px;text-align:left}.pick span{margin-left:auto;font:13px monospace}.pick:before{content:"";border:5px solid transparent;border-left:8px solid currentColor}.pick:hover,.pick[aria-pressed=true]{color:var(--lime)}
+#services{background:white}.service{border-top:1px solid var(--line);padding:24px 16px 16px 0}.service b,.step b{display:block;font-size:20px;letter-spacing:-.03em;margin-bottom:7px}.service svg{width:31px;height:31px;display:block;margin-bottom:18px}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}.num{color:#42576c;font:16px monospace;margin-bottom:22px;border-bottom:1px solid #cad4dc;padding-bottom:14px}.num:before{content:"0"}.step div div{color:var(--muted)}
+#contact{background:linear-gradient(90deg,#030d1b 10%,#041224c9),url(assets/ridge.webp) center/cover}.contact{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}.contact p{color:#c6d3e4;margin:24px 0;max-width:490px}.contact a:not(.btn){border-bottom:1px solid #8a94a6}.contact a:not(.btn):hover{color:var(--lime)}.contact aside{border-left:1px solid #ffffff38;padding-left:12%;line-height:2.3}.contact button{color:var(--lime);margin-left:12px;font-size:13px}.contact strong{font-size:23px}footer{padding:32px 0;font-size:13px;gap:24px}footer img{mix-blend-mode:multiply!important}
+@media(min-width:1800px){.terrain{object-position:top;}}@media(max-width:980px){.wrap{width:90%}.links{gap:19px}.grid,.services{gap:14px}.copy{padding:18px}.steps,.services{grid-template-columns:1fr 1fr}.reels{grid-template-columns:1.2fr 1fr;gap:4%}.hero p{max-width:440px}.contact aside{padding-left:6%}.hero{padding:87px 0 104px}}
+@media(max-width:760px){.wrap{width:88%}nav{height:76px;position:relative}.links{display:none}.links.open{display:grid;position:absolute;top:74px;left:-7%;width:114%;z-index:5;padding:18px 7% 26px;background:#061020;gap:0}.links a{padding:12px}.menuBtn{display:flex;font-weight:bold;font-size:14px;gap:10px}.menuBtn:after{content:"";width:20px;height:7px;border-block:2px solid var(--lime)}nav .btn{display:none}.brand{font-size:17px}.brand small{font-size:9px}.brand img{width:36px}.hero{padding:70px 0 173px}h1{font-size:clamp(38px,11vw,72px)}.hero p{font-size:16px;margin:22px 0 28px}.terrain{height:62%;top:auto;bottom:0;width:165%;left:-59%}.top:before{background:linear-gradient(#030b16 30%,#030b16cf 52%,#030b160f 100%)}.actions{flex-wrap:wrap;gap:19px}.hero .btn{font-size:14px;padding:14px 15px;gap:10px}.watch{font-size:14px;gap:8px}.watch i{width:33px;height:33px}.watch small{display:none}.eyebrow{font-size:11px}.grid,.services,.steps,.reels,.contact{grid-template-columns:1fr;gap:24px}.card .copy{padding:24px}.card h3{font-size:24px}section{padding:58px 0}.row{align-items:start;flex-direction:column;gap:18px;margin-bottom:25px}.contact aside{border:0;padding:0}.reels video{grid-row:2}.reels .eyebrow{margin-bottom:12px}.reels h2{margin-bottom:16px}.service{padding:22px 0 4px}.service svg{float:left;margin-right:14px}.service p{clear:both}footer{flex-wrap:wrap}footer .brand{display:none}.num{margin-bottom:12px}.contact button{margin-left:6px}.contact aside{font-size:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style></head>
+<body id="top">
+<div class="top">
+<svg class="terrain" viewBox="0 0 1942 809" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+<image href="assets/ridge.webp" width="1942" height="809"/>
+<path d="M750 794 944 682 1084 672 1180 540 1284 491 1354 344 1410 306 1470 173" fill="none" stroke="#c1ff50" stroke-width="2" opacity=".85"/>
+<g transform="translate(944 682)"><circle r="14.399999999999999" fill="#bcff37" opacity=".17"/><circle r="6" fill="#beff34" stroke="#0c191f" stroke-width="2"/></g><g transform="translate(1180 540)"><circle r="14.399999999999999" fill="#bcff37" opacity=".17"/><circle r="6" fill="#beff34" stroke="#0c191f" stroke-width="2"/></g><g transform="translate(1354 344)"><circle r="14.399999999999999" fill="#bcff37" opacity=".17"/><circle r="6" fill="#beff34" stroke="#0c191f" stroke-width="2"/></g><g transform="translate(1470 173)"><circle r="21.599999999999998" fill="#bcff37" opacity=".17"/><circle r="9" fill="#beff34" stroke="#0c191f" stroke-width="2"/></g></svg>
+<div class="wrap">
+<nav aria-label="Main"><a href="#top" class="brand"><img alt="" src="assets/dark.webp"><span>GREYROCK<small>SYSTEMS</small></span></a><div class="links" id="links"><a href="#work">Projects</a><a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a></div><a href="#contact" class="btn">Start a project <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a><button class="menuBtn" aria-expanded="false" aria-controls="links">Menu</button></nav>
+<header class="hero"><div class="eyebrow">Custom Python automation</div>
+<h1>Less busywork.<br><em>More time.</em></h1>
+<p>We build Python tools that turn messy spreadsheets, scattered files, and manual reports into repeatable workflows.</p>
+<div class="actions"><a class="btn" href="#work">Explore projects <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12H21M14 5l7 7-7 7"/></svg></a><button class="watch" data-play="0"><i></i>Watch demo <small>0:34</small></button></div></header>
+</div></div>
+<section class="wrap" id="work"><div class="row"><div><div class="eyebrow">Portfolio</div><h2>Selected projects</h2></div><a href="https://github.com/GreyrockSystems">View GitHub <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+<div class="grid"><article class="card"><svg class="art" viewBox="0 0 400 200" aria-hidden="true"><text x="31" y="44" font-size="13" fill="#aed1eb">TOTAL SALES</text><text x="29" y="83" font-weight="bold" font-size="35" fill="white">$250.00</text><path d="M30 176L30 148 71 124 111 139 149 108 187 119 229 80 269 95 311 64 370 38V176Z" fill="url(#glow)"/><defs><linearGradient id="glow" x2="0" y2="1"><stop stop-color="#c2ff42" stop-opacity=".36"/><stop offset="1" stop-color="#c2ff42" stop-opacity="0"/></linearGradient></defs><path d="M30 148 71 124 111 139 149 108 187 119 229 80 269 95 311 64 370 38" stroke="#c1ff41" stroke-width="3" fill="none"/><circle cx="370" cy="38" r="6" fill="#c1ff41"/></svg><div class="copy">
+            <span class="tag">DATA AUTOMATION</span>
+            <h3>CSV Report Generator</h3>
+            <p>
+                Turns raw sales CSV files into a clean summary report with totals,
+                averages, top products, and an exportable output.
+            </p>
+            <details><summary>Project details</summary><ul>
+                <li>Validates required columns</li>
+                <li>Handles missing and malformed values</li>
+                <li>Produces repeatable summary output</li>
+            </ul>
+            <div class="stack">
+                <span>Python</span><span>CSV</span><span>pandas</span>
+            </div>
+        </details></div></article><article class="card"><svg class="art" viewBox="0 0 400 200" aria-hidden="true"><path d="M98 100H173M173 100V42H220M173 100H220M173 100V158H220" fill="none" stroke="#95abc0" stroke-width="2" stroke-dasharray="5 3"/><path d="M37 71q0-8 8-8H76L87 75H130V134H37Z" fill="#84ae26"/><rect x="37" y="83" width="93" height="54" rx="7" fill="#c0fc46"/><rect x="218" y="22" width="148" height="40" rx="7" fill="#233d57"/><path d="M235 33h11l6 6v13h-17z" stroke="#b0f54a" fill="none"/><text x="266" y="47" fill="white" font-size="14">sales.csv</text><rect x="218" y="80" width="148" height="40" rx="7" fill="#233d57"/><path d="M235 91h11l6 6v13h-17z" stroke="#b0f54a" fill="none"/><text x="266" y="105" fill="white" font-size="14">logo.png</text><rect x="218" y="138" width="148" height="40" rx="7" fill="#233d57"/><path d="M235 149h11l6 6v13h-17z" stroke="#b0f54a" fill="none"/><text x="266" y="163" fill="white" font-size="14">orders.db</text></svg><div class="copy">
+            <span class="tag">WORKFLOW AUTOMATION</span>
+            <h3>Smart File Organizer</h3>
+            <p>
+                Sorts a selected folder into categorized subfolders based on
+                file type, with a dry-run mode and duplicate-safe naming.
+            </p>
+            <details><summary>Project details</summary><ul>
+                <li>Preview changes before moving files</li>
+                <li>Preserves existing files</li>
+                <li>Creates an activity log</li>
+            </ul>
+            <div class="stack">
+                <span>Python</span><span>pathlib</span><span>shutil</span>
+            </div>
+        </details></div></article><article class="card"><svg class="art" viewBox="0 0 400 200" aria-hidden="true"><rect x="28" y="25" width="344" height="42" rx="7" fill="#ffffff0e"/><text x="46" y="51" font-size="15" fill="white">INV-014</text><text x="164" y="51" font-size="15" fill="white">$450</text><rect x="251" y="33" width="103" height="26" rx="13" fill="#ffa888" opacity=".14"/><text x="302" y="51" font-size="13" text-anchor="middle" fill="#ffa888">Overdue</text><rect x="28" y="79" width="344" height="42" rx="7" fill="#ffffff0e"/><text x="46" y="105" font-size="15" fill="white">INV-015</text><text x="164" y="105" font-size="15" fill="white">$120</text><rect x="251" y="87" width="103" height="26" rx="13" fill="#bfff48" opacity=".14"/><text x="302" y="105" font-size="13" text-anchor="middle" fill="#bfff48">Paid</text><rect x="28" y="133" width="344" height="42" rx="7" fill="#ffffff0e"/><text x="46" y="159" font-size="15" fill="white">INV-016</text><text x="164" y="159" font-size="15" fill="white">$300</text><rect x="251" y="141" width="103" height="26" rx="13" fill="#9edbff" opacity=".14"/><text x="302" y="159" font-size="13" text-anchor="middle" fill="#9edbff">Upcoming</text></svg><div class="copy">
+            <span class="tag">BUSINESS OPERATIONS</span>
+            <h3>Invoice & Payment Tracker</h3>
+            <p>
+                Reads invoice records, flags overdue and upcoming payments,
+                and creates a concise accounts-receivable report.
+            </p>
+            <details><summary>Project details</summary><ul>
+                <li>Calculates days overdue</li>
+                <li>Separates paid and unpaid invoices</li>
+                <li>Exports a follow-up list</li>
+            </ul>
+            <div class="stack">
+                <span>Python</span><span>CSV</span><span>datetime</span>
+            </div>
+        </details></div></article></div></section>
+<section class="dark" id="videos"><div class="wrap reels"><video id="player" controls playsinline preload="none" poster="assets/cover.jpg" src="assets/Greyrock-Fiverr-Ad.mp4" aria-label="Automation demo"></video>
+<div><div class="eyebrow">Video library</div><h2>See it in action</h2>
+<button class="pick" data-play="0" aria-pressed="true">Automation demo<span>0:34</span></button>
+<button class="pick" data-play="1" aria-pressed="false">Services and pricing<span>0:48</span></button>
+<button class="pick" data-play="2" aria-pressed="false">Greyrock intro<span>0:04</span></button>
+<small role="status" id="status"></small></div></div></section>
+<section id="services"><div class="wrap"><div class="row"><div><div class="eyebrow">Services</div><h2>What we automate</h2></div><a href="#videos" data-play="1">Watch pricing overview <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+<div class="services">
+        <div class="service">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v16H3zM3 10h18M3 15h18M10 10v10"/></svg><b >Spreadsheet cleanup</b>
+            <p>Normalize columns, remove duplicates, validate records, and prepare clean exports.</p>
+        </div>
+
+        <div class="service">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M7 16l5-6 3 3 6-8"/></svg><b >Automated reporting</b>
+            <p>Turn recurring CSV or Excel data into summaries and scheduled reports.</p>
+        </div>
+
+        <div class="service">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6V4h8l3 3h9v13H2zM2 10h20"/></svg><b >File & folder workflows</b>
+            <p>Batch rename, sort, archive, and organize files safely.</p>
+        </div>
+
+        <div class="service">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6a9 3 0 1 0 18 0a9 3 0 1 0-18 0v12a9 3 0 0 0 18 0V6M3 12a9 3 0 0 0 18 0"/></svg><b >Data processing</b>
+            <p>Transform structured data and combine files into a consistent format.</p>
+        </div>
+
+        <div class="service">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18v13H3zM8 7V4h8v3M3 11l9 3 9-3"/></svg><b >Business operations</b>
+            <p>Automate invoice tracking, payment follow-ups, and administrative tasks.</p>
+        </div>
+
+        <div class="service">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7l-5 5 5 5M17 7l5 5-5 5M14 3l-4 18"/></svg><b >Custom Python solutions</b>
+            <p>Replace repetitive manual processes with documented, reliable scripts.</p>
+        </div>
+    </div>
+</div></section>
+<section id="process" class="wrap"><div class="row"><div><div class="eyebrow">Our process</div><h2>From idea to handoff</h2></div></div><div class="steps">
+
+        <div class="step">
+            <div class="num">1</div>
+            <div>
+                <b>Understand the workflow</b>
+                <div style="color:var(--muted)">
+                    Identify the repetitive task, inputs, desired output, and edge cases.
+                </div>
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="num">2</div>
+            <div>
+                <b>Define the solution</b>
+                <div style="color:var(--muted)">
+                    Establish deliverables, timelines, acceptance criteria, and milestones.
+                </div>
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="num">3</div>
+            <div>
+                <b>Develop and test</b>
+                <div style="color:var(--muted)">
+                    Build the automation and test normal and unusual inputs.
+                </div>
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="num">4</div>
+            <div>
+                <b>Deliver and document</b>
+                <div style="color:var(--muted)">
+                    Provide source code, setup instructions, usage notes, and a handoff walkthrough.
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section id="contact" class="dark"><div class="wrap contact"><div><div class="eyebrow">Available for freelance projects</div><h2>Work with Greyrock</h2><p>Tell us what you do by hand, how often you do it, and what you want the finished result to look like.</p>
+<a class="btn" href="mailto:dakotaj1024@icloud.com?subject=Greyrock%20Systems%20Project%20Inquiry">Discuss a project <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div><aside><strong>Dakota Jones</strong> · Founder<br><a href="mailto:dakotaj1024@icloud.com?subject=Greyrock%20Systems%20Project%20Inquiry" id="email">dakotaj1024@icloud.com</a><button id="copy" aria-live="polite">Copy email</button><br><a href="https://github.com/GreyrockSystems">github.com/GreyrockSystems ↗</a></aside></div></section>
+<footer class="wrap"><a href="#top" class="brand"><img alt="" src="assets/light.webp"><span>GREYROCK<small>SYSTEMS</small></span></a><span>© 2026 Greyrock Systems</span><a href="#top">Back to top ↑</a></footer>
+<script>
+const menu=document.querySelector('.menuBtn'),links=document.querySelector('.links');
+function toggle(open){links.classList.toggle('open',open);menu.setAttribute('aria-expanded',open)}
+menu.onclick=()=>toggle(!links.classList.contains('open'));links.onclick=()=>toggle(false);document.onkeydown=e=>{if(e.key==='Escape'&&links.classList.contains('open')){toggle(false);menu.focus()}};
+const player=document.querySelector('video'),pick=[...document.querySelectorAll('.pick')],sources=[player.getAttribute('src'),'assets/Greyrock-Pricing.mp4','assets/Greyrock-Intro.mp4'],statusText=document.querySelector('#status');
+let active=0;
+document.querySelectorAll('[data-play]').forEach(btn=>btn.onclick=async ev=>{
+ ev.preventDefault();const i=Number(btn.dataset.play);statusText.textContent='';
+ if(active!==i){player.removeAttribute('poster');player.src=sources[i];active=i}
+ else if(player.ended)player.currentTime=0;
+ pick.forEach((p,index)=>p.setAttribute('aria-pressed',index===i));player.setAttribute('aria-label',pick[i].firstChild.textContent);
+ player.scrollIntoView({block:'center'});
+ try{await player.play()}catch(err){if(err.name!=='AbortError')statusText.textContent='Press play in the video player to start.'}
+});
+const copy=document.querySelector('#copy'),email=document.querySelector('#email');
+copy.onclick=async()=>{try{await navigator.clipboard.writeText(email.textContent);copy.textContent='Copied!'}catch{let s=window.getSelection();s.selectAllChildren(email);copy.textContent='Email selected'}setTimeout(()=>copy.textContent='Copy email',2600)}
+</script></body></html>
