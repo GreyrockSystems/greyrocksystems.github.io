@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Greyrock Automate 2.0 | Greyrock Systems</title>
+<meta name="description" content="Track invoices, record payments, and automate reports with Greyrock Automate 2.0. Explore a sample workspace and request a free product walkthrough.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Greyrock Automate 2.0 | Greyrock Systems">
+<meta property="og:description" content="Less paperwork. More business. See invoices, payments, and report approvals in one private workspace.">
+<meta property="og:image" content="assets/overview.webp">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/inter-700.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/inter-400.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/mountain.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+<script defer src="workspace.js"></script>
+</head>
+<body id="top">
+<svg aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+<symbol id="gr-icon-grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></symbol>
+<symbol id="gr-icon-invoice" viewBox="0 0 24 24"><path d="M5 21V3l3 1.5L12 3l4 1.5L19 3v18l-3-1.5-4 1.5-4-1.5z M9 9h6 M9 13h5"/></symbol>
+<symbol id="gr-icon-users" viewBox="0 0 24 24"><path d="M13 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0 M2 20v-1a6 5 0 0 1 6-5h2a6 5 0 0 1 6 5v1 M17 5a3 3 0 0 1 0 6 M18 14q4 1 4 6"/></symbol>
+<symbol id="gr-icon-folder" viewBox="0 0 24 24"><path d="M3 19V5h7l2 2h9v12z M4 11h16"/></symbol>
+<symbol id="gr-icon-upload" viewBox="0 0 24 24"><path d="M4 15v5h16v-5 M12 15V3 M7 8l5-5 5 5"/></symbol>
+<symbol id="gr-icon-download" viewBox="0 0 24 24"><path d="M4 15v5h16v-5 M12 3v12 M7 10l5 5 5-5"/></symbol>
+<symbol id="gr-icon-flow" viewBox="0 0 24 24"><path d="M3 3h7v7H3z M14 14h7v7h-7z M6 10v5q0 3 3 3h5"/></symbol>
+<symbol id="gr-icon-chart" viewBox="0 0 24 24"><path d="M3 3v18h18 M8 16v-5 M13 16V5 M18 16V8"/></symbol>
+<symbol id="gr-icon-mail" viewBox="0 0 24 24"><path d="M3 5h18v14H3z M3 6l9 7 9-7"/></symbol>
+<symbol id="gr-icon-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-8 4 16 3-8h5"/></symbol>
+<symbol id="gr-icon-settings" viewBox="0 0 24 24"><path d="M3 6h5m4 0h9 M3 12h10m4 0h4 M3 18h4m4 0h10 M12 6a2 2 0 1 1-4 0 2 2 0 1 1 4 0 M17 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0 M11 18a2 2 0 1 1-4 0 2 2 0 1 1 4 0"/></symbol>
+<symbol id="gr-icon-logout" viewBox="0 0 24 24"><path d="M10 4H4v16h6 M9 12h12m-5-5 5 5-5 5"/></symbol>
+<symbol id="gr-icon-calendar" viewBox="0 0 24 24"><path d="M3 5h18v16H3z M3 10h18 M8 3v4 M16 3v4"/></symbol>
+<symbol id="gr-icon-bell" viewBox="0 0 24 24"><path d="M5 10a7 7 0 0 1 14 0v4l2 3H3l2-3z M10 20q2 3 4 0"/></symbol>
+<symbol id="gr-icon-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+<symbol id="gr-icon-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+<symbol id="gr-icon-right" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+<symbol id="gr-icon-plus" viewBox="0 0 24 24"><path d="M5 12h14 M12 5v14"/></symbol>
+<symbol id="gr-icon-close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+<symbol id="gr-icon-menu" viewBox="0 0 24 24"><path d="M3 6h18 M3 12h18 M3 18h18"/></symbol>
+<symbol id="gr-icon-wallet" viewBox="0 0 24 24"><path d="M20 8H5a2 2 0 0 1 0-4h13v4 M3 6v12q0 2 2 2h15V8 M21 12h-5v4h5z"/></symbol>
+<symbol id="gr-icon-clock" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 7v5l3 2"/></symbol>
+<symbol id="gr-icon-alert" viewBox="0 0 24 24"><path d="M10.3 4a2 2 0 0 1 3.4 0l8 14q1 2-2 2H4q-3 0-1.5-2z M12 9v4 M12 16v.3"/></symbol>
+<symbol id="gr-icon-bolt" viewBox="0 0 24 24"><path d="M14 2 4 14h7l-1 8 10-12h-7z"/></symbol>
+<symbol id="gr-icon-building" viewBox="0 0 24 24"><path d="M3 21h18 M5 21V3h10v18 M15 9h4v12 M9 7h2 M9 11h2 M9 15h2"/></symbol>
+<symbol id="gr-icon-search" viewBox="0 0 24 24"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0 M15 15l6 6"/></symbol>
+<symbol id="gr-icon-play" viewBox="0 0 24 24"><path d="M6 4v16l13-8z"/></symbol>
+<symbol id="gr-icon-check" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></symbol>
+<symbol id="gr-icon-edit" viewBox="0 0 24 24"><path d="M4 16 17 3l4 4-13 13-5 1z M14 6l4 4"/></symbol>
+<symbol id="gr-icon-layers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+<symbol id="gr-icon-rewind" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></symbol>
+<symbol id="gr-icon-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2"/></symbol>
+<symbol id="gr-icon-panel" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 5v14"/></symbol>
+<symbol id="gr-icon-circleplay" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m10 8.5 5.5 3.5-5.5 3.5z" fill="currentColor" stroke-width="1"/></symbol>
+<symbol id="gr-icon-spark" viewBox="0 0 24 24"><path d="M10 4q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9zM19 2v6M16 5h6"/></symbol>
+<symbol id="gr-icon-banknote" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M5.5 12h.1m12.8 0h.1"/></symbol>
+<symbol id="gr-icon-cursor" viewBox="0 0 24 24"><path d="m9 9 12 5-5 2-2 5zM3 3l2 2m4-4v3M1 9h3m9-4 2-2M3 15l2-2"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+ <div class="wrap navrow">
+  <a class="wordmark" href="#top" aria-label="Greyrock Systems home"><img width="37" height="37" src="assets/logo.svg" alt="">Greyrock Systems</a>
+  <nav id="nav" aria-label="Main">
+    <div class="menu-wrap"><button class="nav-product" type="button" aria-expanded="false" aria-controls="product-menu">Product <svg class="i" aria-hidden="true"><use href="#gr-icon-down"/></svg></button>
+      <div id="product-menu" class="floating" hidden>
+        <a href="#product" data-visit="Overview"><svg class="i" aria-hidden="true"><use href="#gr-icon-grid"/></svg>Interactive preview</a>
+        <a href="#product" data-visit="Invoices"><svg class="i" aria-hidden="true"><use href="#gr-icon-invoice"/></svg>Invoice tracking</a>
+        <a href="#product" data-visit="Import data"><svg class="i" aria-hidden="true"><use href="#gr-icon-upload"/></svg>Spreadsheet imports</a>
+        <a href="#product" data-visit="Workflows"><svg class="i" aria-hidden="true"><use href="#gr-icon-flow"/></svg>Workflow approvals</a>
+      </div>
+    </div>
+    <a href="#demos">Demos</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+  </nav>
+  <div class="tools"><button class="btn dark top-cta" data-contact>Book a demo</button><button class="mobile-toggle" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg class="i" aria-hidden="true"><use href="#gr-icon-menu"/></svg><svg class="i" aria-hidden="true"><use href="#gr-icon-close"/></svg></button></div>
+ </div>
+</header>
+<main id="main">
+ <section class="hero" aria-labelledby="hero-title">
+   <div class="alpine" aria-hidden="true"></div>
+   <div class="hero-text">
+    <div class="version"><svg class="i" aria-hidden="true"><use href="#gr-icon-layers"/></svg>Greyrock Automate 2.0</div>
+    <h1 id="hero-title">Less paperwork.<br><span>More business.</span></h1>
+    <p>Track invoices, record payments, and automate reports in one private workspace, managed by Greyrock Systems.</p>
+    <div class="hero-actions"><button class="btn primary" data-contact>Get a free demo</button><button class="btn secondary" data-watch="overview"><svg class="i" aria-hidden="true"><use href="#gr-icon-circleplay"/></svg>Watch demo</button></div>
+   </div>
+   <section id="product" aria-label="Interactive Greyrock sample workspace">
+    <div class="product-shell">
+     <div class="workspace">
+      <aside>
+       <div class="applogo"><img src="assets/logo.svg" width="30" height="30" alt="">Greyrock<span>Automate</span></div>
+       <div class="sideorg"><svg class="i" aria-hidden="true"><use href="#gr-icon-building"/></svg><div>Summit Studio<small>Demo workspace</small></div></div>
+       <nav aria-label="Try Greyrock features"><div class="nav-category">Workspace</div><button data-tab="Overview" aria-current="page"><svg class="i" aria-hidden="true"><use href="#gr-icon-grid"/></svg>Overview</button><button data-tab="Invoices" ><svg class="i" aria-hidden="true"><use href="#gr-icon-invoice"/></svg>Invoices</button><button data-tab="Customers" ><svg class="i" aria-hidden="true"><use href="#gr-icon-users"/></svg>Customers</button><div class="nav-category">Automation</div><button data-tab="Import data" ><svg class="i" aria-hidden="true"><use href="#gr-icon-upload"/></svg>Import data</button><button data-tab="Workflows" ><svg class="i" aria-hidden="true"><use href="#gr-icon-flow"/></svg>Workflows</button><button data-tab="Reports" ><svg class="i" aria-hidden="true"><use href="#gr-icon-chart"/></svg>Reports</button></nav>
+      </aside>
+      <div class="app-body">
+       <div class="mobile-workspace"><div class="applogo"><img src="assets/logo.svg" width="25" height="25" alt="">Greyrock</div><label class="pick"><select id="mobile-tab" aria-label="Try a Greyrock feature"><option>Overview</option><option>Invoices</option><option>Customers</option><option>Import data</option><option>Workflows</option><option>Reports</option></select><svg class="i" aria-hidden="true"><use href="#gr-icon-down"/></svg></label></div>
+       <div class="app-head">
+        <h2 id="app-title">Overview</h2>
+        <div class="app-actions">
+         <label class="pick range"><svg class="i" aria-hidden="true"><use href="#gr-icon-calendar"/></svg><select id="period" aria-label="Cash collection chart period"><option value="6">Last 6 months</option><option value="3">Last 3 months</option><option value="12">Last 12 months</option></select><svg class="i" aria-hidden="true"><use href="#gr-icon-down"/></svg></label>
+         <button id="bell" aria-label="View approval notifications" aria-expanded="false" aria-controls="alerts"><svg class="i" aria-hidden="true"><use href="#gr-icon-bell"/></svg></button>
+         <span class="avatar" aria-label="Demo owner">JD</span>
+        </div>
+        <div class="floating alerts" id="alerts" hidden></div>
+       </div>
+       <div id="panel"></div>
+      </div>
+     </div>
+    </div>
+    <div class="under-preview"><span><svg class="i" aria-hidden="true"><use href="#gr-icon-cursor"/></svg>Interactive preview <span class="sep">·</span> Sample data</span><button id="reset"><svg class="i" aria-hidden="true"><use href="#gr-icon-rewind"/></svg>Reset demo</button></div>
+    <div role="status" id="announce" class="sr"></div>
+   </section>
+ </section>
+ <section class="wrap block demos" id="demos" aria-labelledby="demo-title">
+   <div class="intro"><div class="eyebrow">Product demos</div><h2 id="demo-title">See Greyrock in action.</h2></div>
+   <div class="showcase">
+    <button class="poster" data-watch="overview" aria-label="Play full product walkthrough"><img loading="lazy" src="assets/overview.webp" alt="" width="1300" height="730"><span class="play"><svg class="i" aria-hidden="true"><use href="#gr-icon-play"/></svg></span><span class="video-time">1:12</span></button>
+    <div class="reel">
+     <div class="reel-item"><button data-watch="overview"><svg class="i" aria-hidden="true"><use href="#gr-icon-circleplay"/></svg>From payment to approval<span>1:12</span></button><p>Follow a partial payment through an owner’s review and into a weekly report.</p></div>
+     <div class="reel-item"><button data-watch="imports"><svg class="i" aria-hidden="true"><use href="#gr-icon-circleplay"/></svg>Spot a duplicate invoice<span>0:40</span></button><p>Import six rows, catch the repeat, and see what happens when you upload the file again.</p><a class="textlink" href="assets/June.csv" download><svg class="i" aria-hidden="true"><use href="#gr-icon-download"/></svg>Sample CSV</a></div>
+     <div class="reel-item"><button data-watch="invoice"><svg class="i" aria-hidden="true"><use href="#gr-icon-circleplay"/></svg>Turn a job into an invoice<span>0:30</span></button><p>Bill for labor and equipment, then export the itemized invoice for your customer.</p><a class="textlink" href="assets/Invoice-example.pdf" download><svg class="i" aria-hidden="true"><use href="#gr-icon-download"/></svg>Sample PDF</a></div>
+    </div>
+   </div>
+ </section>
+ <section class="rates" id="pricing" aria-labelledby="pricing-title">
+  <div class="wrap block split">
+    <div class="intro"><div class="eyebrow">Pricing</div><h2 id="pricing-title">Start with one workflow.</h2>
+    <p>See a free demo first. If the workflow fits, try it with your team in a 14-day pilot.</p>
+    <button class="btn primary" data-contact>Request a walkthrough</button>
+    <a class="textlink" href="assets/Greyrock-Service-Menu.pdf" download><svg class="i" aria-hidden="true"><use href="#gr-icon-download"/></svg>Download service menu</a></div>
+    <div class="price-list"><div class="price"><div><h3>14-day pilot</h3><p>Try one workflow in a private portal with sample data, guided setup, team onboarding, and support.</p></div><div class="amount">$350<small>one time</small></div></div><div class="price"><div><h3>Implementation</h3><p>We configure your team’s roles, approval rules, and reports. You approve the scope and price before rollout.</p></div><div class="amount">$750–$1,500<small>one time</small></div></div><div class="price"><div><h3>Managed hosting</h3><p>A dedicated server for your portal, scheduled backups, routine updates, and standard support.</p></div><div class="amount">$249<small>per month</small></div></div><div class="price"><div><h3>Custom development</h3><p>Optional integrations, custom reports, and additional automations. We estimate the hours before work begins.</p></div><div class="amount">$75<small>per hour</small></div></div><p class="fine">All prices in USD. The pilot, implementation, and ongoing hosting are billed separately.</p></div>
+  </div>
+ </section>
+ <section class="wrap block split faq" id="faq" aria-labelledby="faq-title">
+  <div class="intro"><div class="eyebrow">FAQ</div><h2 id="faq-title">Common questions.</h2></div>
+  <div><details><summary>Can I bring my current spreadsheets?<svg class="i" aria-hidden="true"><use href="#gr-icon-plus"/></svg></summary><p>Yes. Greyrock previews CSV and Excel files, checks invoice numbers for duplicates, and separates valid rows from those that need review. Download the error list or correct the source file before you import.</p></details><details><summary>Does Greyrock process payments?<svg class="i" aria-hidden="true"><use href="#gr-icon-plus"/></svg></summary><p>Your bank or payment provider handles the transaction. Record the amount received in Greyrock to update the invoice balance and the reports your team uses.</p></details><details><summary>What can I try during the 14-day pilot?<svg class="i" aria-hidden="true"><use href="#gr-icon-plus"/></svg></summary><p>Pick one recurring task, such as a weekly balance report. We configure a private portal, walk your team through it using sample data, and provide support during the pilot. The pilot costs $350. Implementation and hosting are separate purchases.</p></details><details><summary>Who controls approvals and access?<svg class="i" aria-hidden="true"><use href="#gr-icon-plus"/></svg></summary><p>Your workspace owner assigns team roles and chooses which workflows need approval. A team member can request a report and the owner can approve or reject the request. Workspace accounts do not give users access to the underlying server.</p></details><details><summary>Who manages my server?<svg class="i" aria-hidden="true"><use href="#gr-icon-plus"/></svg></summary><p>With managed hosting, Greyrock Systems handles your dedicated server, scheduled backups, routine updates, and standard support. We agree on the setup and support scope before rollout.</p></details></div>
+ </section>
+ <section class="closing"><div><h2>What takes the most time<br>each week?</h2><button class="btn primary" data-contact>Book a free demo</button></div></section>
+</main>
+<footer class="wrap"><div><a class="wordmark" href="#top" aria-label="Greyrock Systems home"><img width="37" height="37" src="assets/logo.svg" alt="">Greyrock Systems</a><p>© 2026 Greyrock Systems</p></div>
+ <nav aria-label="Footer"><a href="#product">Product</a><a href="#demos">Demos</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><button data-contact>Contact</button></nav>
+</footer>
+<dialog id="contact" aria-labelledby="request-title" class="modal">
+ <button class="x" aria-label="Close" data-close><svg class="i" aria-hidden="true"><use href="#gr-icon-close"/></svg></button>
+ <div class="eyebrow">Greyrock Systems</div>
+ <h2 id="request-title">Request a free demo</h2>
+ <p>Tell Dakota what you’d like to see. He’ll email you to arrange a walkthrough using sample data.</p>
+ <form method="post" action="https://formsubmit.co/dakotaj1024@icloud.com" id="lead">
+  <input type="hidden" name="_subject" value="Greyrock Automate 2.0 demo request">
+  <input type="text" name="_honey" autocomplete="off" hidden tabindex="-1">
+  <div class="pair"><label>Your name<input type="text" name="name" autocomplete="name" required maxlength="80" pattern=".*\S.*"></label>
+  <label>Company <span>(optional)</span><input name="company" autocomplete="organization" maxlength="100"></label></div>
+  <label>Work email<input type="email" name="email" autocomplete="email" required maxlength="180"></label>
+  <label>What would you like to automate?<textarea name="message" rows="3" placeholder="For example, our Friday balance report" maxlength="900" required></textarea></label>
+  <small>FormSubmit forwards your request to Dakota Jones. Please leave out private customer details.</small>
+  <button class="btn primary" type="submit">Send demo request</button>
+ </form>
+ <div class="email"><a href="mailto:dakotaj1024@icloud.com?subject=Greyrock%20Automate%202.0%20demo">dakotaj1024@icloud.com</a><button class="textlink" id="copy"><svg class="i" aria-hidden="true"><use href="#gr-icon-copy"/></svg><span aria-live="polite">Copy email</span></button></div>
+</dialog>
+<dialog id="video" aria-labelledby="video-title">
+ <div class="video-head"><h2 id="video-title"></h2><button class="x" data-close aria-label="Close video"><svg class="i" aria-hidden="true"><use href="#gr-icon-close"/></svg></button></div>
+ <video id="player" playsinline controls preload="none"></video>
+ <div class="video-foot"><a class="textlink" download id="get-film"><svg class="i" aria-hidden="true"><use href="#gr-icon-download"/></svg> Download MP4</a><button class="btn primary" data-contact>Get a free demo</button></div>
+</dialog>
+<dialog id="payment" class="modal" aria-labelledby="payment-title">
+ <button class="x" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#gr-icon-close"/></svg></button>
+ <div class="eyebrow">Sample workspace</div><h2 id="payment-title">Record a payment</h2>
+ <div id="payment-note"></div>
+ <form id="payment-form"><label>Payment amount (USD)<input id="amount" inputmode="decimal" step=".01" type="number" min="0.01" required></label>
+ <small>This changes the demo only. No money moves.</small>
+ <button class="btn primary">Record sample payment</button></form>
+</dialog>
+</body></html>
